@@ -2,4 +2,4 @@
 Author: William Song
 
 
-Solving merge conflicts is sooooo hard!
+Solving merge conflicts takes conscious effort, but I can do it!
