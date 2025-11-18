@@ -2,4 +2,4 @@
 Author: William Song
 
 
-MDS D522 Individual Assignment 1
+Solving merge conflicts is sooooo hard!
